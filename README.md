@@ -1,4 +1,4 @@
-# 🤖 Chat IA - Interface Streamlit
+# 🤖 Chat IA 
 
 Uma interface bonita e moderna para conversar com modelos de IA usando Groq API e LangChain.
 
